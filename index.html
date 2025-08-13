@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hot Topics</title>
+
+  <!-- Google Fonts: serif for headings, sans-serif for body -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <!-- Main site CSS -->
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <!-- Site header with logo and navigation -->
+  <header class="site-header">
+    <div class="brand">
+        <img src="./img/logo.png" alt="Hot Topics logo" width="80" height="40">
+    </div>
+    <nav class="nav">
+      <!-- Links load HTML partials -->
+      <a href="./partials/home.html" class="nav-link is-active">home</a>
+      <a href="./partials/portfolio.html" class="nav-link">portfolio</a>
+    </nav>
+
+    <!-- Masthead with background image and tagline -->
+    <div class="masthead" role="img" aria-label="Abstract money-related header">
+      <h1 class="tagline">Hot Topics — Insight That Inspires Action.</h1>
+    </div>
+  </header>
+
+  <!-- Dynamic main content -->
+  <main id="content" aria-live="polite"></main>
+
+  <!-- Footer with company info and basic social links -->
+  <footer class="site-footer">
+    <p class="company">© 2025 Hot Topics Studio • 123 Rueter St, Ottawa, ON • (343) 123-4567</p>
+    <p class="social">
+      <a href="#">G+</a> · <a href="#">LinkedIn</a> · <a href="#">Facebook</a> · <a href="#">Twitter</a>
+    </p>
+  </footer>
+
+  <!-- Main JavaScript file -->
+  <script src="./js/app.js"></script>
+</body>
+</html>

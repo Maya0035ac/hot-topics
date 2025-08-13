@@ -1,0 +1,148 @@
+/* Mobile */
+:root{ font-size:0.75rem;
+}
+
+/* Tablet */
+@media (min-width:35rem){
+    :root{ font-size:1rem; }
+}
+
+/* Desktop */
+@media (min-width:80rem){
+    :root{ font-size:1.25rem; }
+}
+
+*{ box-sizing:border-box; }
+
+body{
+  margin:0; color:#2F3A44; line-height:1.5;
+  font-family:"Source Sans 3", Arial, sans-serif; 
+  background:#fff;
+}
+
+h1,h2,h3{
+  font-family:Merriweather, Georgia, serif;
+  margin:1rem 0;
+}
+
+.site-header{ text-align:center; }
+.brand{ font-size:2rem; padding:1rem 0; }
+
+.nav{
+  display:flex; gap:1rem; justify-content:center;
+  padding-bottom:1rem;
+}
+
+.nav-link{
+  padding:.6rem 1rem;
+  background:#F5F7FA;
+  border:1px solid #e5e7eb;
+  text-decoration:none;
+  color:#2F3A44;
+}
+
+.nav-link.is-active{
+  outline:2px solid #2C7DA0;
+  outline-offset:2px;
+}
+
+.masthead{
+  background: url("../img/hero.jpg") center/cover no-repeat, #7FC8F8;
+  padding:3rem 0;
+  border-top:1px solid #e5e7eb;
+  border-bottom:1px solid #e5e7eb;
+}
+
+.tagline{
+  margin:0;
+  color:rgba(0, 0, 0, 0.558);
+  font-size:3rem;
+}
+
+#content{
+  width:min(92%,64rem);
+  margin:2rem auto;
+}
+
+.article{
+  border-bottom:1px solid #e5e7eb;
+  padding:1.25rem 0;
+}
+
+figure{ margin:0; }
+figure img{
+  width:100%;
+  height:auto;
+  display:block;
+  background:#eee;
+}
+figcaption{
+  font-size:.9em;
+  color:#6b7280;
+  margin-top:.4rem;
+}
+
+/* Tablet+: 2 columns */
+.row{ display:block; }
+@media (min-width:35rem){
+  .row{ display:flex; gap:1rem; align-items:flex-start; }
+  .media{ flex:0 0 40%; max-width:40%; }
+  .text{ flex:1 1 60%; }
+}
+
+/* Desktop */
+@media (min-width:80rem){
+  body{ display:block; }
+  #content{ margin-left:3rem; margin-right:auto; }
+}
+
+
+/* Portfolio grid: 1 / 2 / 3 columns */
+.grid{
+    --gap:1rem;
+    list-style:none; padding:0; margin:1rem 0 0;
+    display:grid;
+    gap:var(--gap);
+    grid-template-columns:1fr;
+  }
+  .grid > *{
+    min-width:0; /* Prevents flex/grid overflow */
+  }
+  
+  /* Tablet: 2 columns */
+  @media (min-width:35rem){
+    .grid{ grid-template-columns:repeat(2, minmax(0,1fr)); }
+  }
+  
+  /* Desktop: 3 columns */
+  @media (min-width:80rem){
+    .grid{ grid-template-columns:repeat(3, minmax(0,1fr)); }
+  }
+  
+  .card{
+    border:1px solid #e5e7eb;
+    border-radius:.5rem;
+    background:#fff;
+    overflow:hidden;
+  }
+  .card figure{
+    padding:1rem;
+    background:#F5F7FA;
+  }
+  .card .name{
+    text-align:center;
+    padding:0 0 1rem;
+    color:#6b7280;
+  }
+  
+  .site-footer{
+    border-top:1px solid #e5e7eb;
+    padding:2rem 0 3rem;
+    text-align:center;
+  }
+  .company{ margin:0 0 .5rem; }
+  .social a{
+    color:#6b7280;
+    text-decoration:none;
+    margin:0 .25rem;
+  }
